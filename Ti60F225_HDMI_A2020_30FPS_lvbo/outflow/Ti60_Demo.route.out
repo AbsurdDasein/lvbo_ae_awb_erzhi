@@ -1,0 +1,820 @@
+WARNING  : No ports matched 'dsi_refclk_i'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:18] No valid pin(s) found for clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:18] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : No ports matched 'clk_pixel_2x'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:28] No valid pin(s) found for clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:28] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : No ports matched 'clk_54m'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:33] No valid pin(s) found for clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:33] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[0]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:41] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:41] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:41] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[0]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:42] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:42] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:42] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[1]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:43] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:43] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:43] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[1]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:44] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:44] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:44] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[2]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:45] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:45] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:45] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[2]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:46] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:46] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:46] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[3]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:47] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:47] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:47] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[3]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:48] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:48] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:48] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[4]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:49] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:49] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:49] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[4]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:50] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:50] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:50] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[5]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:51] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:51] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:51] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[5]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:52] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:52] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:52] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[6]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:53] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:53] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:53] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[6]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:54] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:54] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:54] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[7]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:55] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:55] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:55] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[7]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:56] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:56] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:56] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_href'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:57] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:57] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:57] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_href'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:58] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:58] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:58] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_vsync'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:59] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:59] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:59] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_vsync'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:60] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:60] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:60] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:86] Missing value for option -period, please type 'create_clock -help' for usage info
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:86] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : No ports matched 'i_dqs_n_hi[0]'
+WARNING  : No ports matched 'i_dqs_n_lo[0]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:305] set_input_delay: No valid input port(s) found
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:305] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'i_dqs_n_lo[0]'
+WARNING  : No ports matched 'i_dqs_n_hi[0]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:306] set_input_delay: No valid input port(s) found
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:306] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'i_dqs_n_hi[1]'
+WARNING  : No ports matched 'i_dqs_n_lo[1]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:311] set_input_delay: No valid input port(s) found
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:311] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'i_dqs_n_lo[1]'
+WARNING  : No ports matched 'i_dqs_n_hi[1]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:312] set_input_delay: No valid input port(s) found
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:312] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:540] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:540] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:540] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:541] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:541] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:541] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:542] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:542] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:542] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:543] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:543] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:543] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:544] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:544] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:544] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:545] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:545] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:545] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxd1_hs_i[*]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:546] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:546] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:546] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxd1_hs_i[*]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:547] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:547] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:547] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:548] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:548] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:548] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:549] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:549] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:549] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxd2_hs_i[*]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:550] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:550] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:550] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxd2_hs_i[*]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:551] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:551] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:551] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:552] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:552] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:552] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:553] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:553] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:553] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxd3_hs_i[*]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:554] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:554] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:554] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxd3_hs_i[*]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:555] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:555] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:555] Unable to run 'set_input_delay' constraint due to warnings found
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Router Setup
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : [Setup Parallel Routing Scheduler]
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Route Circuit with 32 threads
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Beneficial skew enabled! Optimizing clock skews ... 
+INFO     : Non-legalized beneficial skew improved geomean CPD by 4.15% (from 4598ps to 4407ps)
+INFO     : CSS improved CPD of clock tdqss_clk by 0.00% (from 2010ps to 2010ps)
+INFO     : CSS improved CPD of clock core_clk by 16.80% (from 4476ps to 3724ps)
+INFO     : CSS improved CPD of clock tac_clk by 0.00% (from 2053ps to 2053ps)
+INFO     : CSS improved CPD of clock twd_clk by 0.00% (from 2195ps to 2195ps)
+INFO     : CSS improved CPD of clock clk_sys by 1.65% (from 50102ps to 49277ps)
+INFO     : CSS improved CPD of clock clk_pixel by 0.00% (from 4656ps to 4656ps)
+INFO     : Discretized beneficial skew improved geomean CPD by 3.28% (from 4598ps to 4447ps in 13 iterations and 0.5 sec)
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Overridding delay budgets for 443 synchronizer-related pins
+
+INFO     : Iter  1: overlap=44310   heapops=4616553    (0%) cpd=49277 frr=1.00  msec=1850
+INFO     : [Setup Delay Budgets | 677.5 ms]
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Hold Fixing
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Total min wire delay:   6368513
+INFO     : Hold fix wire delay:       5154
+INFO     : Hold fix delay ratio:     0.08%
+INFO     : Pins requiring hold fix:  0.13%
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Iter  2: overlap=26591   heapops=3974156    (20%) cpd=49086 frr=1.00  msec=561
+INFO     : Iter  3: overlap=21128   heapops=3541973    (30%) cpd=49074 frr=1.00  msec=501
+INFO     : Iter  4: overlap=17296   heapops=3203114    (36%) cpd=49089 frr=1.00  msec=474
+INFO     : Iter  5: overlap=14100   heapops=2848535    (42%) cpd=49091 frr=1.00  msec=445
+INFO     : Iter  6: overlap=11507   heapops=2530790    (48%) cpd=49099 frr=1.00  msec=425
+INFO     : Iter  7: overlap=9525    heapops=2128312    (53%) cpd=49104 frr=1.00  msec=363
+INFO     : Iter  8: overlap=8179    heapops=1851848    (58%) cpd=49113 frr=1.00  msec=326
+INFO     : Iter  9: overlap=7184    heapops=1732869    (60%) cpd=49124 frr=1.00  msec=322
+INFO     : Iter 10: overlap=6397    heapops=1644697    (62%) cpd=49123 frr=1.00  msec=323
+INFO     : Iter 11: overlap=5723    heapops=1520618    (62%) cpd=49118 frr=1.00  msec=296
+INFO     : Iter 12: overlap=4997    heapops=1438459    (64%) cpd=49164 frr=1.00  msec=284
+INFO     : Iter 13: overlap=4538    heapops=1456010    (64%) cpd=49152 frr=1.00  msec=288
+INFO     : Iter 14: overlap=3921    heapops=1451760    (64%) cpd=49189 frr=1.00  msec=312
+INFO     : Iter 15: overlap=3645    heapops=1400030    (64%) cpd=49234 frr=1.00  msec=276
+INFO     : Iter 16: overlap=2902    heapops=1313431    (64%) cpd=49583 frr=1.01  msec=248
+INFO     : Iter 17: overlap=2513    heapops=1351335    (65%) cpd=50831 frr=1.03  msec=248
+INFO     : Iter 18: overlap=2079    heapops=1406318    (66%) cpd=50519 frr=1.03  msec=313
+INFO     : Iter 19: overlap=1544    heapops=1561480    (63%) cpd=51725 frr=1.05  msec=339
+INFO     : Iter 20: overlap=1281    heapops=1429104    (66%) cpd=51185 frr=1.04  msec=331
+INFO     : Iter 21: overlap=1126    heapops=1220755    (66%) cpd=53191 frr=1.08  msec=229
+INFO     : Iter 22: overlap=759     heapops=1332783    (67%) cpd=54044 frr=1.10  msec=266
+INFO     : Iter 23: overlap=592     heapops=1136204    (67%) cpd=53845 frr=1.09  msec=203
+INFO     : Iter 24: overlap=504     heapops=1141503    (66%) cpd=54009 frr=1.10  msec=213
+INFO     : Iter 25: overlap=374     heapops=1149383    (67%) cpd=53627 frr=1.09  msec=230
+INFO     : Iter 26: overlap=348     heapops=1080478    (67%) cpd=54224 frr=1.10  msec=209
+INFO     : [Rebuild Parallel Routing Scheduler]
+INFO     : Iter 27: overlap=189     heapops=1029852    (68%) cpd=53689 frr=1.09  msec=246
+INFO     : Iter 28: overlap=186     heapops=963589     (68%) cpd=53798 frr=1.09  msec=223
+INFO     : Iter 29: overlap=131     heapops=953617     (68%) cpd=53201 frr=1.08  msec=221
+INFO     : Iter 30: overlap=110     heapops=950053     (68%) cpd=53003 frr=1.08  msec=221
+INFO     : Iter 31: overlap=75      heapops=944749     (68%) cpd=53396 frr=1.08  msec=220
+INFO     : Iter 32: overlap=53      heapops=927523     (68%) cpd=52610 frr=1.07  msec=209
+INFO     : Iter 33: overlap=46      heapops=933471     (68%) cpd=52748 frr=1.07  msec=211
+INFO     : Iter 34: overlap=35      heapops=911411     (68%) cpd=52407 frr=1.06  msec=211
+INFO     : Iter 35: overlap=31      heapops=925127     (68%) cpd=52333 frr=1.06  msec=217
+INFO     : Iter 36: overlap=16      heapops=925627     (68%) cpd=52401 frr=1.06  msec=213
+INFO     : Iter 37: overlap=15      heapops=933518     (68%) cpd=52442 frr=1.06  msec=220
+INFO     : Iter 38: overlap=6       heapops=911938     (68%) cpd=52481 frr=1.07  msec=212
+INFO     : Iter 39: overlap=5       heapops=911300     (68%) cpd=52473 frr=1.06  msec=215
+INFO     : Iter 40: overlap=1       heapops=909542     (68%) cpd=52500 frr=1.07  msec=222
+INFO     : Iter 41: overlap=1       heapops=908134     (68%) cpd=52538 frr=1.07  msec=217
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Beneficial skew enabled! Optimizing clock skews ... 
+INFO     : Non-legalized beneficial skew improved geomean CPD by 0.00% (from 4809ps to 4809ps)
+INFO     : CSS improved CPD of clock tdqss_clk by 0.00% (from 2196ps to 2196ps)
+INFO     : CSS improved CPD of clock core_clk by 0.00% (from 3953ps to 3953ps)
+INFO     : CSS improved CPD of clock tac_clk by 0.00% (from 2108ps to 2108ps)
+INFO     : CSS improved CPD of clock twd_clk by 0.00% (from 2196ps to 2196ps)
+INFO     : CSS improved CPD of clock clk_sys by 0.16% (from 52562ps to 52479ps)
+INFO     : CSS improved CPD of clock clk_pixel by 0.00% (from 5859ps to 5859ps)
+INFO     : Discretized beneficial skew improved geomean CPD by 0.02% (from 4809ps to 4808ps in 1 iterations and 0.4 sec)
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Iter 42: overlap=0       heapops=907007     (68%) cpd=52479 frr=1.06  msec=623
+INFO     : Iter 43: overlap=4       heapops=909145     (68%) cpd=52457 frr=1.06  msec=215
+INFO     : Iter 44: overlap=1       heapops=908312     (68%) cpd=52509 frr=1.07  msec=217
+INFO     : Iter 45: overlap=1       heapops=906852     (68%) cpd=52457 frr=1.06  msec=235
+INFO     : Iter 46: overlap=1       heapops=906741     (68%) cpd=52506 frr=1.07  msec=209
+INFO     : Iter 47: overlap=0       heapops=906115     (68%) cpd=52479 frr=1.06  msec=213
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Routing Result
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Routing Succeeded in 15.49 seconds taking 47 iterations! 
+INFO     : 
+INFO     : First iteration critical path delay = 49.277 ns 
+INFO     : Last iteration critical path delay  = 52.479 ns (ratio = 1.06)
+INFO     : Max Routing Heap Size = 65,461
+INFO     : Routing trace written to file 'D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/outflow/Ti60_Demo.troutingtraces' 
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Routing took 21.3248 seconds.
+INFO     : 	Routing took 105.406 seconds (approximately) in total CPU time.
+INFO     : Routing virtual memory usage: begin = 234.096 MB, end = 373.6 MB, delta = 139.504 MB
+INFO     : 	Routing peak virtual memory usage = 522.352 MB
+INFO     : Routing resident set memory usage: begin = 244.548 MB, end = 383.444 MB, delta = 138.896 MB
+INFO     : 	Routing peak resident set memory usage = 492.872 MB
+           ***** Beginning stage final timing analysis ... *****
+WARNING  : No ports matched 'dsi_refclk_i'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:18] No valid pin(s) found for clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:18] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : No ports matched 'clk_pixel_2x'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:28] No valid pin(s) found for clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:28] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : No ports matched 'clk_54m'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:33] No valid pin(s) found for clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:33] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[0]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:41] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:41] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:41] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[0]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:42] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:42] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:42] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[1]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:43] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:43] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:43] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[1]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:44] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:44] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:44] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[2]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:45] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:45] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:45] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[2]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:46] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:46] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:46] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[3]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:47] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:47] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:47] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[3]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:48] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:48] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:48] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[4]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:49] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:49] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:49] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[4]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:50] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:50] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:50] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[5]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:51] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:51] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:51] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[5]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:52] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:52] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:52] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[6]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:53] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:53] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:53] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[6]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:54] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:54] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:54] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[7]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:55] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:55] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:55] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[7]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:56] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:56] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:56] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_href'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:57] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:57] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:57] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_href'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:58] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:58] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:58] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_vsync'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:59] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:59] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:59] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_vsync'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:60] No clocks matched 'cmos_pclk'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:60] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:60] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:86] Missing value for option -period, please type 'create_clock -help' for usage info
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:86] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : No ports matched 'i_dqs_n_lo[0]'
+WARNING  : No ports matched 'i_dqs_n_hi[0]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:305] set_input_delay: No valid input port(s) found
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:305] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'i_dqs_n_lo[0]'
+WARNING  : No ports matched 'i_dqs_n_hi[0]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:306] set_input_delay: No valid input port(s) found
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:306] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'i_dqs_n_lo[1]'
+WARNING  : No ports matched 'i_dqs_n_hi[1]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:311] set_input_delay: No valid input port(s) found
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:311] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'i_dqs_n_lo[1]'
+WARNING  : No ports matched 'i_dqs_n_hi[1]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:312] set_input_delay: No valid input port(s) found
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:312] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:540] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:540] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:540] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:541] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:541] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:541] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:542] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:542] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:542] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:543] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:543] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:543] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:544] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:544] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:544] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:545] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:545] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:545] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxd1_hs_i[*]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:546] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:546] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:546] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxd1_hs_i[*]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:547] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:547] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:547] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:548] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:548] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:548] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:549] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:549] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:549] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxd2_hs_i[*]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:550] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:550] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:550] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxd2_hs_i[*]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:551] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:551] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:551] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:552] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:552] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:552] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:553] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:553] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:553] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxd3_hs_i[*]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:554] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:554] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:554] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxd3_hs_i[*]'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:555] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:555] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/Ti60_Demo.pt.sdc:555] Unable to run 'set_input_delay' constraint due to warnings found
+Maximum possible analyzed clocks frequency
+ Clock Name  Period (ns)  Frequency (MHz)     Edge
+ tdqss_clk       2.306       433.651         (R-R)
+ core_clk        4.062       246.184         (R-R)
+ tac_clk         2.218       450.857         (R-R)
+ twd_clk         2.306       433.651         (R-R)
+ clk_sys        52.579        19.019         (R-R)
+ clk_pixel       5.969       167.532         (R-R)
+
+Geomean max period: 4.968
+
+Setup (Max) Clock Relationship
+  Launch Clock    Capture Clock   Constraint (ns)     Slack (ns)          Edge
+   tdqss_clk        tdqss_clk           2.604            0.298           (R-R)
+   tdqss_clk        core_clk            2.604            2.117           (R-R)
+   core_clk         tdqss_clk           2.604            0.996           (R-R)
+   core_clk         core_clk            5.208            1.146           (R-R)
+   core_clk         tac_clk             2.604            2.245           (R-R)
+   core_clk         twd_clk             0.651            0.333           (R-R)
+   core_clk         clk_sys             0.001           -0.570           (R-R)
+   tac_clk          core_clk            2.604            2.110           (R-R)
+   tac_clk          tac_clk             2.604            0.386           (R-R)
+   tac_clk          clk_sys             0.001           -0.583           (R-R)
+   twd_clk          core_clk            1.953            0.023           (R-R)
+   twd_clk          twd_clk             2.604            0.298           (R-R)
+   twd_clk          clk_sys             0.001           -0.451           (R-R)
+   clk_sys          core_clk            0.001           -0.897           (R-R)
+   clk_sys          tac_clk             0.001           -0.549           (R-R)
+   clk_sys          twd_clk             0.001           -0.656           (R-R)
+   clk_sys          clk_sys            10.417          -42.162           (R-R)
+   clk_sys          clk_pixel           0.001           -1.131           (R-R)
+   clk_pixel        clk_sys             0.001           -0.761           (R-R)
+   clk_pixel        clk_pixel          13.441            7.472           (R-R)
+
+Hold (Min) Clock Relationship
+  Launch Clock    Capture Clock   Constraint (ns)     Slack (ns)          Edge
+   tdqss_clk        tdqss_clk           0.000           0.086            (R-R)
+   tdqss_clk        core_clk            0.000           0.150            (R-R)
+   core_clk         tdqss_clk           0.000           0.076            (R-R)
+   core_clk         core_clk            0.000           0.028            (R-R)
+   core_clk         tac_clk             0.000           0.068            (R-R)
+   core_clk         twd_clk            -1.953           2.016            (R-R)
+   core_clk         clk_sys             0.000           0.081            (R-R)
+   tac_clk          core_clk            0.000           0.159            (R-R)
+   tac_clk          tac_clk             0.000           0.029            (R-R)
+   tac_clk          clk_sys             0.000           0.112            (R-R)
+   twd_clk          core_clk           -0.651           0.780            (R-R)
+   twd_clk          twd_clk             0.000           0.050            (R-R)
+   twd_clk          clk_sys             0.000           0.131            (R-R)
+   clk_sys          core_clk            0.000           0.140            (R-R)
+   clk_sys          tac_clk             0.000           0.089            (R-R)
+   clk_sys          twd_clk             0.000           0.095            (R-R)
+   clk_sys          clk_sys             0.000           0.026            (R-R)
+   clk_sys          clk_pixel           0.000           0.118            (R-R)
+   clk_pixel        clk_sys             0.000           0.109            (R-R)
+   clk_pixel        clk_pixel           0.000           0.104            (R-R)
+
+WARNING  : Clock domain between core_clk (rising) and clk_sys (rising) may not meet (slack: -0.570 ns) the setup (max) timing requirement
+WARNING  : Clock domain between tac_clk (rising) and clk_sys (rising) may not meet (slack: -0.583 ns) the setup (max) timing requirement
+WARNING  : Clock domain between twd_clk (rising) and clk_sys (rising) may not meet (slack: -0.451 ns) the setup (max) timing requirement
+WARNING  : Clock domain between clk_sys (rising) and core_clk (rising) may not meet (slack: -0.897 ns) the setup (max) timing requirement
+WARNING  : Clock domain between clk_sys (rising) and tac_clk (rising) may not meet (slack: -0.549 ns) the setup (max) timing requirement
+WARNING  : Clock domain between clk_sys (rising) and twd_clk (rising) may not meet (slack: -0.656 ns) the setup (max) timing requirement
+WARNING  : Clock domain between clk_sys (rising) and clk_sys (rising) may not meet (slack: -42.162 ns) the setup (max) timing requirement
+WARNING  : Clock domain between clk_sys (rising) and clk_pixel (rising) may not meet (slack: -1.131 ns) the setup (max) timing requirement
+WARNING  : Clock domain between clk_pixel (rising) and clk_sys (rising) may not meet (slack: -0.761 ns) the setup (max) timing requirement
+INFO     : Write Timing Report to "D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/outflow\Ti60_Demo.timing.rpt" ...
+INFO     : final timing analysis took 12.2955 seconds.
+INFO     : 	final timing analysis took 15.5156 seconds (approximately) in total CPU time.
+INFO     : final timing analysis virtual memory usage: begin = 421.288 MB, end = 488.288 MB, delta = 67 MB
+INFO     : 	final timing analysis peak virtual memory usage = 522.352 MB
+INFO     : final timing analysis resident set memory usage: begin = 429.144 MB, end = 491.244 MB, delta = 62.1 MB
+INFO     : 	final timing analysis peak resident set memory usage = 492.872 MB
+           ***** Ending stage final timing analysis *****
+           
+           ***** Beginning stage netlist pre-processing ... *****
+INFO     : Successfully Read in Verific binary Netlist dump file "D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/outflow/Ti60_Demo.vdb".
+INFO     : ***** Beginning VDB Netlist Checker ... *****
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(11): Input/inout port clk_24m is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(12): Input/inout port clk_25m is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(21): Input/inout port clk_pixel_2x is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(22): Input/inout port clk_pixel_10x is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(30): Input/inout port dsi_refclk_i is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(31): Input/inout port dsi_byteclk_i is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(32): Input/inout port dsi_serclk_i is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(33): Input/inout port dsi_txcclk_i is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(60): Input/inout port clk_lvds_1x is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(61): Input/inout port clk_lvds_7x is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(62): Input/inout port clk_27m is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(63): Input/inout port clk_54m is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(97): Input/inout port i_dqs_n_hi[1] is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(98): Input/inout port i_dqs_n_lo[1] is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(121): Input/inout port csi_ctl0_i is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(125): Input/inout port csi_ctl1_i is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(129): Input/inout port csi_scl_i is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(136): Input/inout port csi_rxc_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(137): Input/inout port csi_rxc_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(156): Input/inout port csi_rxd1_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(157): Input/inout port csi_rxd1_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(158): Input/inout port csi_rxd1_hs_i[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(165): Input/inout port csi_rxd2_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(166): Input/inout port csi_rxd2_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(167): Input/inout port csi_rxd2_hs_i[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(174): Input/inout port csi_rxd3_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(175): Input/inout port csi_rxd3_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(176): Input/inout port csi_rxd3_hs_i[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(235): Input/inout port dsi_txd0_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(236): Input/inout port dsi_txd0_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(237): Input/inout port dsi_txd1_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(238): Input/inout port dsi_txd1_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(239): Input/inout port dsi_txd2_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(240): Input/inout port dsi_txd2_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(241): Input/inout port dsi_txd3_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(242): Input/inout port dsi_txd3_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(247): Input/inout port uart_rx_i is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(257): Input/inout port cmos_sdat_IN is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(262): Input/inout port cmos_pclk is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(263): Input/inout port cmos_vsync is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(264): Input/inout port cmos_href is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(265): Input/inout port cmos_data[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(266): Input/inout port cmos_ctl1 is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(316): Input/inout port lcd_tp_sda_i is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(320): Input/inout port lcd_tp_scl_i is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(324): Input/inout port lcd_tp_int_i is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(344): Input/inout port lcd_b7_0_i[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(345): Input/inout port lcd_g7_0_i[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : D:\FPGAbisai\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb\Ti60F225_HDMI_A2020_30FPS_lvbo\example_top.v(346): Input/inout port lcd_r7_0_i[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : CE port of EFX_DSP48 instance mult_218 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_rgb888_to_gray/mult_10 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance mult_217 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_rgb888_to_gray/mult_11 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_rgb888_to_gray/mult_12 is permanently disabled [VDB-8002]
+WARNING  : Found 105 warnings in the post-synthesis netlist.
+INFO     : VDB Netlist Checker took 0.0203001 seconds.
+INFO     : 	VDB Netlist Checker took 0.203125 seconds (approximately) in total CPU time.
+INFO     : VDB Netlist Checker virtual memory usage: begin = 431.192 MB, end = 431.272 MB, delta = 0.08 MB
+INFO     : 	VDB Netlist Checker peak virtual memory usage = 522.352 MB
+INFO     : VDB Netlist Checker resident set memory usage: begin = 443.168 MB, end = 443.24 MB, delta = 0.072 MB
+INFO     : 	VDB Netlist Checker peak resident set memory usage = 492.872 MB
+INFO     : ***** Ending VDB Netlist Checker ... *****
+INFO     : Reading core interface constraints file "D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/outflow/Ti60_Demo.interface.csv"
+INFO     : Successfully read core interface constraints file "D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/outflow/Ti60_Demo.interface.csv"
+INFO     : Net clk_lvds_1x promoted to global due to interface constraints.
+INFO     : Net cmos_pclk promoted to global due to interface constraints.
+INFO     : Net clk_pixel_10x promoted to global due to interface constraints.
+INFO     : Net clk_lvds_7x promoted to global due to interface constraints.
+INFO     : Net clk_27m promoted to global due to interface constraints.
+INFO     : Net dsi_serclk_i promoted to global due to interface constraints.
+INFO     : Net dsi_byteclk_i promoted to global due to interface constraints.
+INFO     : Net dsi_txcclk_i promoted to global due to interface constraints.
+INFO     : Found 0 constant generator nets.
+INFO     : Pass 0: Swept away 0 nets with no fanout.
+INFO     : logical_block #0(clk_24m) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #1(clk_25m) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #5(clk_pixel_2x) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #9(dsi_refclk_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #33(clk_54m) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #149(i_dqs_n_hi[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #150(i_dqs_n_hi[0]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #151(i_dqs_n_lo[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #152(i_dqs_n_lo[0]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #171(csi_ctl0_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #174(csi_ctl1_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #177(csi_scl_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #181(csi_rxc_lp_p_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #182(csi_rxc_lp_n_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #202(csi_rxd1_lp_n_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #203(csi_rxd1_lp_p_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #204(csi_rxd1_hs_i[7]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #205(csi_rxd1_hs_i[6]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #206(csi_rxd1_hs_i[5]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #207(csi_rxd1_hs_i[4]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #208(csi_rxd1_hs_i[3]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #209(csi_rxd1_hs_i[2]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #210(csi_rxd1_hs_i[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #211(csi_rxd1_hs_i[0]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #215(csi_rxd2_lp_p_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #216(csi_rxd2_lp_n_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #217(csi_rxd2_hs_i[7]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #218(csi_rxd2_hs_i[6]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #219(csi_rxd2_hs_i[5]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #220(csi_rxd2_hs_i[4]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #221(csi_rxd2_hs_i[3]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #222(csi_rxd2_hs_i[2]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #223(csi_rxd2_hs_i[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #224(csi_rxd2_hs_i[0]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #228(csi_rxd3_lp_p_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #229(csi_rxd3_lp_n_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #230(csi_rxd3_hs_i[7]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #231(csi_rxd3_hs_i[6]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #232(csi_rxd3_hs_i[5]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #233(csi_rxd3_hs_i[4]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #234(csi_rxd3_hs_i[3]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #235(csi_rxd3_hs_i[2]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #236(csi_rxd3_hs_i[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #237(csi_rxd3_hs_i[0]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #310(dsi_txd0_lp_p_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #311(dsi_txd0_lp_n_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #312(dsi_txd1_lp_p_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #313(dsi_txd1_lp_n_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #314(dsi_txd2_lp_p_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #315(dsi_txd2_lp_n_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #316(dsi_txd3_lp_p_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #317(dsi_txd3_lp_n_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #318(uart_rx_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #327(cmos_sdat_IN) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #331(cmos_vsync) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #332(cmos_href) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #333(cmos_data[7]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #334(cmos_data[6]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #335(cmos_data[5]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #336(cmos_data[4]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #337(cmos_data[3]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #338(cmos_data[2]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #339(cmos_data[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #340(cmos_data[0]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #341(cmos_ctl1) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #439(lcd_tp_sda_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #442(lcd_tp_scl_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #445(lcd_tp_int_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #500(lcd_b7_0_i[7]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #501(lcd_b7_0_i[6]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #502(lcd_b7_0_i[5]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #503(lcd_b7_0_i[4]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #504(lcd_b7_0_i[3]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #505(lcd_b7_0_i[2]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #506(lcd_b7_0_i[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #507(lcd_b7_0_i[0]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #508(lcd_g7_0_i[7]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #509(lcd_g7_0_i[6]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #510(lcd_g7_0_i[5]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #511(lcd_g7_0_i[4]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #512(lcd_g7_0_i[3]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #513(lcd_g7_0_i[2]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #514(lcd_g7_0_i[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #515(lcd_g7_0_i[0]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #516(lcd_r7_0_i[7]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #517(lcd_r7_0_i[6]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #518(lcd_r7_0_i[5]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #519(lcd_r7_0_i[4]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #520(lcd_r7_0_i[3]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #521(lcd_r7_0_i[2]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #522(lcd_r7_0_i[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #523(lcd_r7_0_i[0]) has no fanout.
+INFO     : Removing input.
+INFO     : Pass 0: Swept away 92 blocks with no fanout.
+INFO     : Pass 1: Swept away 0 nets with no fanout.
+INFO     : Pass 1: Swept away 0 blocks with no fanout.
+INFO     : Swept away 0 nets and 92 blocks in total.
+INFO     : Removed 0 LUT buffers
+INFO     : Sweept away 92 nodes
+INFO     : Successfully created VPR logical netlist from Verific binary DataBase file "D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/outflow/Ti60_Demo.vdb".
+INFO     : Netlist pre-processing took 0.2264 seconds.
+INFO     : 	Netlist pre-processing took 0.390625 seconds (approximately) in total CPU time.
+INFO     : Netlist pre-processing virtual memory usage: begin = 405.648 MB, end = 448.016 MB, delta = 42.368 MB
+INFO     : 	Netlist pre-processing peak virtual memory usage = 522.352 MB
+INFO     : Netlist pre-processing resident set memory usage: begin = 417.604 MB, end = 459.092 MB, delta = 41.488 MB
+INFO     : 	Netlist pre-processing peak resident set memory usage = 492.872 MB
+           ***** Ending stage netlist pre-processing *****
+           
+           ***** Beginning stage packed netlist loading ... *****
+INFO     : Load Global Network took 0.63669 seconds.
+INFO     : 	Load Global Network took 0.171875 seconds (approximately) in total CPU time.
+INFO     : Load Global Network virtual memory usage: begin = 448.016 MB, end = 455.528 MB, delta = 7.512 MB
+INFO     : 	Load Global Network peak virtual memory usage = 522.352 MB
+INFO     : Load Global Network resident set memory usage: begin = 459.092 MB, end = 466.776 MB, delta = 7.684 MB
+INFO     : 	Load Global Network peak resident set memory usage = 492.872 MB
+INFO     : Reading D:/Efinity/2025.1/arch/.\rr_pb_hier_mapping.xml
+INFO     : Read proto netlist file D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/work_pnr\Ti60_Demo.net_proto
+INFO     : Read proto netlist for file "D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/work_pnr\Ti60_Demo.net_proto" took 0.018 seconds
+INFO     : Setup net and block data structure took 0.149 seconds
+INFO     : Reading core interface constraints file "D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/outflow/Ti60_Demo.interface.csv"
+INFO     : Successfully read core interface constraints file "D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/outflow/Ti60_Demo.interface.csv"
+INFO     : Packed netlist loading took 0.9806 seconds.
+INFO     : 	Packed netlist loading took 0.453125 seconds (approximately) in total CPU time.
+INFO     : Packed netlist loading virtual memory usage: begin = 448.016 MB, end = 486.696 MB, delta = 38.68 MB
+INFO     : 	Packed netlist loading peak virtual memory usage = 522.352 MB
+INFO     : Packed netlist loading resident set memory usage: begin = 459.092 MB, end = 496.636 MB, delta = 37.544 MB
+INFO     : 	Packed netlist loading peak resident set memory usage = 496.636 MB
+           ***** Ending stage packed netlist loading *****
+           
+INFO     : Run checks after load placement.
+INFO     : Reading core interface constraints file "D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/outflow/Ti60_Demo.interface.csv"
+INFO     : Successfully read core interface constraints file "D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/outflow/Ti60_Demo.interface.csv"
+INFO     : Successfully loaded placement data from "D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/outflow/Ti60_Demo.place".
+           ***** Beginning stage bitstream generation ... *****
+INFO     : Reading core interface constraints file "D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/outflow/Ti60_Demo.interface.csv"
+INFO     : Successfully read core interface constraints file "D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/outflow/Ti60_Demo.interface.csv"
+INFO     : Finished writing bitstream file D:/FPGAbisai/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo_ae_awb/Ti60F225_HDMI_A2020_30FPS_lvbo/work_pnr\Ti60_Demo.lbf.
+INFO     : Bitstream generation took 1.52741 seconds.
+INFO     : 	Bitstream generation took 1.45312 seconds (approximately) in total CPU time.
+INFO     : Bitstream generation virtual memory usage: begin = 450.776 MB, end = 563.696 MB, delta = 112.92 MB
+INFO     : 	Bitstream generation peak virtual memory usage = 563.696 MB
+INFO     : Bitstream generation resident set memory usage: begin = 460.904 MB, end = 575.156 MB, delta = 114.252 MB
+INFO     : 	Bitstream generation peak resident set memory usage = 575.156 MB
+           ***** Ending stage bitstream generation *****
+           
+INFO     : The entire flow of EFX_PNR took 86.8226 seconds.
+INFO     : 	The entire flow of EFX_PNR took 274.141 seconds (approximately) in total CPU time.
+INFO     : The entire flow of EFX_PNR virtual memory usage: begin = 19.828 MB, end = 563.24 MB, delta = 543.412 MB
+INFO     : 	The entire flow of EFX_PNR peak virtual memory usage = 563.696 MB
+INFO     : The entire flow of EFX_PNR resident set memory usage: begin = 21.272 MB, end = 574.724 MB, delta = 553.452 MB
+INFO     : 	The entire flow of EFX_PNR peak resident set memory usage = 575.16 MB
